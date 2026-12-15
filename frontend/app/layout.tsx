@@ -34,7 +34,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "LawCaseAI Dashboard Preview",
+        alt: "LawCaseAI — AI-powered legal case management",
       },
     ],
     locale: "es_ES",

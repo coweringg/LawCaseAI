@@ -31,6 +31,17 @@ export const metadata: Metadata = {
   openGraph: {
     title: "LawCaseAI - Enterprise AI Legal Case Management",
     description: "Professional AI-driven legal case management for US lawyers.",
+    url: "https://lawcaseai-gamma.vercel.app",
+    siteName: "LawCaseAI",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "LawCaseAI — AI-powered legal case management",
+      },
+    ],
+    locale: "en_US",
     type: "website",
   },
 };
